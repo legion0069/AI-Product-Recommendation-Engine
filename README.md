@@ -59,7 +59,7 @@ To bypass GitHub Actions scheduling queue delays, this repository uses an extern
 - [x] **Day 12**: Real-Time Session-Based Recommender & Short-Term Intent Tracker
 - [x] **Day 13**: Implicit Feedback Processor (Clicks, Views, Cart Additions & Dwell Time)
 - [x] **Day 14**: Dynamic Re-Ranking, Novelty Boost & Filter-Bubble Mitigator
-- [ ] **Day 15**: Context-Aware Recommendations (Temporal, Seasonal & Device Context)
+- [x] **Day 15**: Context-Aware Recommendations (Temporal, Seasonal & Device Context)
 - [ ] **Day 16**: Market Basket Analysis & Frequently Bought Together (Apriori Engine)
 - [ ] **Day 17**: Personalized Promotion Affinity & Price Sensitivity Matcher
 
