@@ -64,7 +64,7 @@ To bypass GitHub Actions scheduling queue delays, this repository uses an extern
 - [x] **Day 17**: Personalized Promotion Affinity & Price Sensitivity Matcher
 
 ### Phase 4: Evaluation, Metrics & Explainability (Days 18–22)
-- [ ] **Day 18**: Recommendation Evaluation Suite (Precision@K, Recall@K, MAP & NDCG)
+- [x] **Day 18**: Recommendation Evaluation Suite (Precision@K, Recall@K, MAP & NDCG)
 - [ ] **Day 19**: Explainable AI Recommendation Layer ('Why Recommended for You')
 - [ ] **Day 20**: A/B Testing Framework & Multi-Armed Bandit Exploration Engine
 - [ ] **Day 21**: User Negative Signal & Dislike Feedback Loop Processor
