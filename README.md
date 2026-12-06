@@ -67,7 +67,7 @@ To bypass GitHub Actions scheduling queue delays, this repository uses an extern
 - [x] **Day 18**: Recommendation Evaluation Suite (Precision@K, Recall@K, MAP & NDCG)
 - [x] **Day 19**: Explainable AI Recommendation Layer ('Why Recommended for You')
 - [x] **Day 20**: A/B Testing Framework & Multi-Armed Bandit Exploration Engine
-- [ ] **Day 21**: User Negative Signal & Dislike Feedback Loop Processor
+- [x] **Day 21**: User Negative Signal & Dislike Feedback Loop Processor
 - [ ] **Day 22**: High-Speed Vector Similarity Search & Index Optimization
 
 ### Phase 5: API & Interactive Web Dashboard (Days 23–27)
